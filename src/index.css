@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+    --color-wt-aqua: #E0F7FA;
+    --color-wt-ocean: #0288D1;
+    --color-wt-dark-blue: #01579B;
+}

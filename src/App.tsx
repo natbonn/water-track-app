@@ -1,16 +1,11 @@
+import {WaterTracker}from "./pages/WaterTracker.tsx";
 
 
 function App() {
 
   return (
       <>
-        {/*<Layout pageTitle="Home Page">*/}
-
-        {/*  <Card title="">*/}
-        {/*    /!*<Timer/>*!/*/}
-        {/*  </Card>*/}
-
-        {/*</Layout>*/}
+        <WaterTracker />
       </>
   )
 }
