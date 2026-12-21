@@ -11,7 +11,7 @@ export const ProgressBar = ({ count, goal }: ProgressBarProps) => {
   return (
     <div className="w-full">
       <div className="mb-2 flex items-center justify-between font-bold text-wt-dark-blue">
-        <span>Πρόοδος</span>
+        <span>Ποτήρια</span>
         <span>{safeCount} / {safeGoal}</span>
       </div>
 
