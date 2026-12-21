@@ -1,13 +1,7 @@
-import {WaterTracker}from "./pages/WaterTracker.tsx";
-
+import { WaterTracker } from "./pages/WaterTracker.tsx";
 
 function App() {
-
-  return (
-      <>
-        <WaterTracker />
-      </>
-  )
+  return <WaterTracker />;
 }
 
 export default App;
